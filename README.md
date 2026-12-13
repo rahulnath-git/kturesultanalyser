@@ -2,22 +2,6 @@
 
 KTU Result Analyser is a lightweight web application for parsing KTU result PDFs, storing result batches in SQLite, and generating GPA and subject analytics through a plain HTML, CSS, and JavaScript interface.
 
-## What the application does
-
-- Uploads a KTU-format result PDF and stores it as a named batch.
-- Extracts department, course, register number, subject code, and grade details from the PDF.
-- Lets you edit the grade-to-point map used for GPA calculation.
-- Lets you update course credits per subject so GPA can be weighted correctly.
-- Shows per-student GPA, subject-wise pass statistics, class average GPA, top 5 students, and bottom 5 students.
-- Keeps uploaded batches in a local SQLite database for later review.
-
-## Technology stack
-
-- Frontend: HTML, CSS, vanilla JavaScript
-- Backend: Python 3
-- Database: SQLite
-- PDF parsing: `pypdf`
-
 ## Project structure
 
 ```text
@@ -39,45 +23,6 @@ app/
 │   └── test_parser.py
 └── docs/
     └── architecture.md
-```
-
-## Local deployment
-
-### 1. Create and activate a virtual environment
-
-On Windows PowerShell:
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-
-### 2. Install dependencies
-
-```powershell
-pip install -r requirements.txt
-```
-
-### 3. Run the server
-
-```powershell
-python app.py
-```
-
-The application will start at:
-
-```text
-http://127.0.0.1:8000
-```
-
-### 4. Open the application
-
-Visit `http://127.0.0.1:8000` in your browser, upload a KTU result PDF, and start analysing.
-
-## Running tests
-
-```powershell
-python -m unittest discover -s tests
 ```
 
 ## Notes and assumptions
